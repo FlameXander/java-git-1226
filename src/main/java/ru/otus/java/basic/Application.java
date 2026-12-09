@@ -8,7 +8,9 @@ public class Application {
 
         System.out.println("Добавили в шаблоны новое поле");
         int x = 10;
-        System.out.println(x);
+        int n = 20;
+        System.out.println(x + n);
+        System.out.println("-");
     }
 
     public static void printSum() {
