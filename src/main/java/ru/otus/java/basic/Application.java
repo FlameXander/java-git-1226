@@ -5,6 +5,10 @@ public class Application {
         System.out.println("Hello World");
         System.out.println(2);
         printSum();
+
+        System.out.println("Добавили в шаблоны новое поле");
+        int x = 10;
+        System.out.println(x);
     }
 
     public static void printSum() {
