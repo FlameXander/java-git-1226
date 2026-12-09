@@ -5,13 +5,14 @@ public class Application {
         System.out.println("Hello World");
         System.out.println(2);
         printSum();
-
+        System.out.println(1);
         System.out.println("Добавили в шаблоны новое поле");
         int x = 10;
         int n = 20;
         System.out.println(x + n);
         System.out.println("-");
         System.out.println(0);
+        System.out.println(2);
     }
 
     public static void printSum() {
