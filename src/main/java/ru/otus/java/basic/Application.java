@@ -5,7 +5,6 @@ public class Application {
         System.out.println("Hello World");
         System.out.println(2);
         printSum();
-        System.out.println("-");
     }
 
     public static void printSum() {
