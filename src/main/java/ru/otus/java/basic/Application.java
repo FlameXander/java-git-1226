@@ -11,6 +11,7 @@ public class Application {
         int n = 20;
         System.out.println(x + n);
         System.out.println("-");
+        System.out.println(0);
     }
 
     public static void printSum() {
