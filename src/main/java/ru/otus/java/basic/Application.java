@@ -4,5 +4,10 @@ public class Application {
     static void main() {
         System.out.println("Hello World");
         System.out.println(2);
+        printSum();
+    }
+
+    public static void printSum() {
+        System.out.println("1 + 1 = 2");
     }
 }
