@@ -10,7 +10,7 @@ public class Application {
         int x = 10;
         int n = 20;
         System.out.println(x + n);
-        System.out.println("-");
+        System.out.println("3");
         System.out.println(0);
         System.out.println(2);
     }
